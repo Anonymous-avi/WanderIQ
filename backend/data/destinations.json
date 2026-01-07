@@ -1,0 +1,32 @@
+{
+  "goa": {
+    "name": "Goa",
+    "desc": "Beaches, nightlife, and relaxed coastal vibes.",
+    "spots": ["Baga Beach", "Calangute Beach", "Fort Aguada"],
+    "itinerary": [
+      "Relax at beaches",
+      "Explore forts",
+      "Waterfalls & markets"
+    ]
+  },
+  "bali": {
+    "name": "Bali",
+    "desc": "Tropical paradise with temples and rice terraces.",
+    "spots": ["Ubud", "Tanah Lot", "Kuta Beach"],
+    "itinerary": [
+      "Ubud temples",
+      "Beach day",
+      "Sunset at Uluwatu"
+    ]
+  },
+  "bangkok": {
+    "name": "Bangkok",
+    "desc": "Vibrant city known for nightlife, temples, and street food.",
+    "spots": ["Grand Palace", "Wat Arun", "Khao San Road"],
+    "itinerary": [
+      "Visit Grand Palace & Wat Arun",
+      "Explore markets & street food",
+      "Nightlife at Khao San Road"
+    ]
+  }
+}

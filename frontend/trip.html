@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Trip Details | WanderIQ</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="trip-page">
+
+  <div class="trip-card">
+    <h1 id="trip-destination"></h1>
+
+    <div class="trip-meta">
+      <span id="trip-days"></span>
+      <span id="trip-mood" class="badge"></span>
+    </div>
+
+    <h3>🗺️ Your Itinerary</h3>
+    <ul id="trip-itinerary" class="itinerary-list"></ul>
+
+    <div class="trip-actions">
+      <button class="danger" id="delete-btn">🗑 Delete Trip</button>
+      <button class="secondary" onclick="goBack()">⬅ Back</button>
+    </div>
+  </div>
+
+  <script src="js/trip.js"></script>
+</body>
+</html>

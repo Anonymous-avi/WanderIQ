@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>WanderIQ | Travel Planner</title>
+  <link rel="stylesheet" href="css/auth.css" />
+</head>
+<body>
+
+  <div class="auth-container">
+    <h2>Create Travel Plan 🌍</h2>
+
+    <input type="text" id="destination" placeholder="Destination" />
+    <input type="number" id="days" placeholder="Number of days" />
+    <select id="mood">
+      <option value="">Select Mood</option>
+      <option value="relax">Relax</option>
+      <option value="adventure">Adventure</option>
+      <option value="party">Party</option>
+      <option value="nature">Nature</option>
+    </select>
+
+    <button onclick="createPlan()">Generate Plan</button>
+
+    <pre id="output"></pre>
+
+    <button onclick="goBack()">⬅ Back</button>
+  </div>
+
+  <script src="js/planner.js"></script>
+</body>
+</html>
